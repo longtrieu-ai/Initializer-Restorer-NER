@@ -24,10 +24,6 @@ python diffusionner.py train --config configs/ace2004.conf
 | GENIA | 81.45 | **81.69** |
 | CleanCoNLL | 93.79 | **94.70** |
 
-## Code
-
-Code and model checkpoints will be released upon publication.
-
 ## Citation
 
 ```bibtex
