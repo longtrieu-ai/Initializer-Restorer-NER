@@ -1,0 +1,278 @@
+[
+    {
+        "tokens": [
+            "Xinhua",
+            "News",
+            "Agency",
+            ",",
+            "Canberra",
+            ",",
+            "August",
+            "31st"
+        ],
+        "entities": [
+            {
+                "type": "ORG",
+                "start": 0,
+                "end": 3
+            },
+            {
+                "type": "GPE",
+                "start": 4,
+                "end": 5
+            }
+        ],
+        "relations": [],
+        "orig_id": "chtb_277.eng",
+        "ltokens": [],
+        "rtokens": [
+            "The",
+            "Chinese",
+            "government",
+            "and",
+            "the",
+            "Australian",
+            "government",
+            "signed",
+            "an",
+            "agreement",
+            "today",
+            ",",
+            "wherein",
+            "the",
+            "Australian",
+            "party",
+            "would",
+            "provide",
+            "China",
+            "with",
+            "a",
+            "preferential",
+            "financial",
+            "loan",
+            "of",
+            "150",
+            "million",
+            "Australian",
+            "dollars",
+            "."
+        ],
+        "entities_preds": [
+            {
+                "type": "ORG",
+                "start": 0,
+                "end": 3,
+                "source": "gliner-community/gliner_small-v2.5"
+            },
+            {
+                "type": "LOC",
+                "start": 4,
+                "end": 5,
+                "source": "gliner-community/gliner_small-v2.5"
+            },
+            {
+                "type": "ORG",
+                "start": 0,
+                "end": 3,
+                "source": "ychenNLP/arabic-ner-ace"
+            },
+            {
+                "type": "GPE",
+                "start": 4,
+                "end": 5,
+                "source": "ychenNLP/arabic-ner-ace"
+            }
+        ]
+    },
+    {
+        "tokens": [
+            "The",
+            "Chinese",
+            "government",
+            "and",
+            "the",
+            "Australian",
+            "government",
+            "signed",
+            "an",
+            "agreement",
+            "today",
+            ",",
+            "wherein",
+            "the",
+            "Australian",
+            "party",
+            "would",
+            "provide",
+            "China",
+            "with",
+            "a",
+            "preferential",
+            "financial",
+            "loan",
+            "of",
+            "150",
+            "million",
+            "Australian",
+            "dollars",
+            "."
+        ],
+        "entities": [
+            {
+                "type": "GPE",
+                "start": 0,
+                "end": 3
+            },
+            {
+                "type": "GPE",
+                "start": 1,
+                "end": 2
+            },
+            {
+                "type": "GPE",
+                "start": 4,
+                "end": 7
+            },
+            {
+                "type": "GPE",
+                "start": 5,
+                "end": 6
+            },
+            {
+                "type": "GPE",
+                "start": 13,
+                "end": 16
+            },
+            {
+                "type": "GPE",
+                "start": 14,
+                "end": 15
+            },
+            {
+                "type": "GPE",
+                "start": 18,
+                "end": 19
+            },
+            {
+                "type": "GPE",
+                "start": 27,
+                "end": 28
+            }
+        ],
+        "relations": [],
+        "orig_id": "chtb_277.eng",
+        "ltokens": [
+            "Xinhua",
+            "News",
+            "Agency",
+            ",",
+            "Canberra",
+            ",",
+            "August",
+            "31st"
+        ],
+        "rtokens": [
+            "According",
+            "to",
+            "the",
+            "agreement",
+            ",",
+            "this",
+            "loan",
+            "will",
+            "be",
+            "mainly",
+            "used",
+            "in",
+            "infrastructure",
+            "projects",
+            "such",
+            "as",
+            "telecommunications",
+            ",",
+            "municipal",
+            "water",
+            "supplies",
+            "and",
+            "sewage",
+            "treatments",
+            ",",
+            "etc",
+            "."
+        ],
+        "entities_preds": [
+            {
+                "type": "ORG",
+                "start": 1,
+                "end": 3,
+                "source": "gliner-community/gliner_small-v2.5"
+            },
+            {
+                "type": "ORG",
+                "start": 5,
+                "end": 7,
+                "source": "gliner-community/gliner_small-v2.5"
+            },
+            {
+                "type": "ORG",
+                "start": 14,
+                "end": 16,
+                "source": "gliner-community/gliner_small-v2.5"
+            },
+            {
+                "type": "GPE",
+                "start": 18,
+                "end": 19,
+                "source": "gliner-community/gliner_small-v2.5"
+            },
+            {
+                "type": "GPE",
+                "start": 1,
+                "end": 2,
+                "source": "ychenNLP/arabic-ner-ace"
+            },
+            {
+                "type": "GPE",
+                "start": 2,
+                "end": 3,
+                "source": "ychenNLP/arabic-ner-ace"
+            },
+            {
+                "type": "GPE",
+                "start": 5,
+                "end": 6,
+                "source": "ychenNLP/arabic-ner-ace"
+            },
+            {
+                "type": "GPE",
+                "start": 6,
+                "end": 7,
+                "source": "ychenNLP/arabic-ner-ace"
+            },
+            {
+                "type": "GPE",
+                "start": 14,
+                "end": 15,
+                "source": "ychenNLP/arabic-ner-ace"
+            },
+            {
+                "type": "ORG",
+                "start": 15,
+                "end": 16,
+                "source": "ychenNLP/arabic-ner-ace"
+            },
+            {
+                "type": "GPE",
+                "start": 18,
+                "end": 19,
+                "source": "ychenNLP/arabic-ner-ace"
+            },
+            {
+                "type": "GPE",
+                "start": 27,
+                "end": 28,
+                "source": "ychenNLP/arabic-ner-ace"
+            }
+        ]
+    }
+]

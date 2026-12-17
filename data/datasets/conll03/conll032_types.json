@@ -1,0 +1,25 @@
+{
+    "entities": {
+        "ORG": {
+            "verbose": "ORG",
+            "short": "ORG",
+            "full": "Organization"
+        },
+        "MISC": {
+            "verbose": "MISC",
+            "short": "MISC",
+            "full": "Miscellaneous"
+        },
+        "PER": {
+            "verbose": "PER",
+            "short": "PER",
+            "full": "Person"
+        },
+        "LOC": {
+            "verbose": "LOC",
+            "short": "LOC",
+            "full": "Location"
+        }
+    },
+    "relations": {}
+}

@@ -1,0 +1,14 @@
+.idea/
+**/__pycache__
+.vscode/
+runs/
+configs/analysis
+checkpoints/
+local_models
+data/**
+!data/
+!data/raw_dataset/
+!data/raw_dataset/**
+!data/datasets/
+!data/datasets/**
+logs

@@ -1,0 +1,17 @@
+{
+    "entities": {
+        "NS": {
+            "verbose": "NS",
+            "short": "NS"
+        },
+        "NT": {
+            "verbose": "NT",
+            "short": "NT"
+        },
+        "NR": {
+            "verbose": "NR",
+            "short": "NR"
+        }
+    },
+    "relations": {}
+}

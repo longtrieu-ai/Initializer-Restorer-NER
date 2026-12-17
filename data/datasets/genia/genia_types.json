@@ -1,0 +1,30 @@
+{
+    "entities": {
+        "DNA": {
+            "verbose": "DNA",
+            "short": "DNA",
+            "full": "Deoxyribonucleic acid"
+        },
+        "RNA": {
+            "verbose": "RNA",
+            "short": "RNA",
+            "full": "Ribonucleic acid"
+        },
+        "cell_type": {
+            "verbose": "cell_type",
+            "short": "cell_type",
+            "full": "Cell type"
+        },
+        "protein": {
+            "verbose": "protein",
+            "short": "protein",
+            "full": "Protein"
+        },
+        "cell_line": {
+            "verbose": "cell_line",
+            "short": "cell_line",
+            "full": "Cell line"
+        }
+    },
+    "relations": {}
+}

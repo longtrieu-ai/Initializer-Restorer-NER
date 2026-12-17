@@ -11,6 +11,11 @@ Diffusion-based NER models trained with EMA tend to act as single-step generator
 
 A **hybrid training strategy**: mixing ground truth spans, noisy predictions, and random noise — is key to making the Restorer robust to the Initializer's errors.
 
+### Training
+```
+python diffusionner.py train --config configs/ace2004.conf
+```
+
 ## Results
 
 | Dataset | Baseline (DiffusionNER) | Ours |
